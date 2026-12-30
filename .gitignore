@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Environment and deployment
+.env*
+.vercel
+
+# Mac
+.DS_Store
