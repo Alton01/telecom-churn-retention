@@ -39,7 +39,7 @@ const NAV = [
   { href: "/", label: "Retention planner", short: "Plan" },
   { href: "/customers", label: "Customers", short: "Customers" },
   { href: "/check", label: "Check a customer", short: "Check" },
-  { href: "/about", label: "About the model", short: "About" },
+  { href: "/about", label: "About the app", short: "About" },
 ]
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

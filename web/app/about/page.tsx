@@ -7,7 +7,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { API_URL } from "@/lib/api"
 
 export const metadata: Metadata = {
-  title: "About the model",
+  title: "About the app",
   description: "How ChurnPred was built: Cell2Cell data, XGBoost churn model, survival analysis, lifetime value and a budget-constrained retention planner.",
 }
 
@@ -62,14 +62,6 @@ export default function AboutPage() {
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <BuiltBy />
-          <a href={REPO_URL} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-sm font-medium text-teal-700 underline-offset-4 hover:underline dark:text-teal-400">
-            Code on GitHub <ArrowUpRight className="size-4" aria-hidden />
-          </a>
-          <a href={`${API_URL}/docs`} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-sm font-medium text-teal-700 underline-offset-4 hover:underline dark:text-teal-400">
-            API documentation <ArrowUpRight className="size-4" aria-hidden />
-          </a>
         </div>
       </section>
 
