@@ -52,17 +52,17 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur">
                 <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
                   <Link href="/" className="flex items-center gap-2 font-semibold">
-                    <span className="flex size-8 items-center justify-center rounded-lg bg-teal-600 text-white">
+                    <span className="hidden sm:flex size-8 items-center justify-center rounded-lg bg-teal-600 text-white">
                       <UserCheck className="size-5" aria-hidden />
                     </span>
-                    <span className="text-lg tracking-tight">ChurnPred</span>
+                    <span className="text-sm sm:text-lg tracking-tight">ChurnPred</span>
                   </Link>
-                  <nav className="flex items-center gap-1 text-sm">
+                  <nav className="flex items-center gap-1 text-[12px] sm:text-sm">
                     {NAV.map((item) => (
                       <Link
                         key={item.href}
                         href={item.href}
-                        className="rounded-md px-2 py-1.5 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground lg:px-3"
+                        className="rounded-md px-1 sm:px-2 py-1.5 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground lg:px-3"
                       >
                         <span className="hidden lg:inline">{item.label}</span>
                         <span className="lg:hidden">{item.short}</span>
