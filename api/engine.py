@@ -342,19 +342,20 @@ def demo_values(settings=None):
 def _row(i, v, s):
     var = float(v["value_at_risk"][i])
     revenue = DEMO_REVENUE[i]
+    percentile = risk_percentile(float(DEMO_P_MONTH[i]))
     return {
         "customer_id": DEMO_IDS[i],
         "months_in_service": int(DEMO_TENURE[i]) if not math.isnan(DEMO_TENURE[i]) else None,
         "monthly_revenue": None if math.isnan(revenue) else float(revenue),
         "churn_chance_month": float(DEMO_P_MONTH[i]),
         "churn_chance_12m": float(v["churn_12m"][i]),
+        "risk_group": int(min(10, percentile // 10 + 1)),
         "clv": float(v["clv"][i]),
         "value_at_risk": var,
         "expected_gain": s["save_rate"] * var - s["offer_cost"],
         "top_driver": DEMO_TOP_REASON[i]["driver"],
         "suggested_action": DEMO_TOP_REASON[i]["action"],
     }
-
 
 def plan(settings=None, list_limit=500):
     # Compare targeting strategies on the demo base and pick who to contact

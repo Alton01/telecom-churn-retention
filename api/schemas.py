@@ -154,12 +154,12 @@ class CustomerRow(BaseModel):
     monthly_revenue: Optional[float]
     churn_chance_month: float
     churn_chance_12m: float
+    risk_group: int
     clv: float
     value_at_risk: float
     expected_gain: float
     top_driver: Optional[str]
     suggested_action: Optional[str]
-
 
 class PlanResult(BaseModel):
     settings: Settings

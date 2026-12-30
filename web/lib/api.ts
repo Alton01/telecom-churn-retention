@@ -59,6 +59,7 @@ export type CustomerRow = {
   monthly_revenue: number | null
   churn_chance_month: number
   churn_chance_12m: number
+  risk_group: number
   clv: number
   value_at_risk: number
   expected_gain: number
